@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olight_ble"
+version = "0.3.0"
+description = "Python library for controlling Olight BLE / SIG-Mesh devices (e.g. Olight Sphere)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "AGPL-3.0-or-later" }
+keywords = ["olight", "bluetooth", "ble", "sig-mesh", "tuya", "home-automation"]
+dependencies = [
+    "bleak>=0.20.0",       # BLE transport
+    "pycryptodome>=3.18",  # AES-CBC (Tuya point-to-point path)
+    "cryptography>=41",    # AES-CMAC / AES-CCM (SIG-Mesh path)
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Home Automation",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+
+[project.urls]
+Homepage = "https://github.com/your-org/olight_ble"
+
+[tool.setuptools.packages.find]
+include = ["olight_ble*"]
+
+[tool.pytest.ini_options]
+python_files = ["test_*.py"]

@@ -1,0 +1,37 @@
+# ── Secrets / local config (never publish) ──────────────────────────────────
+# real mesh keys + device map (use olight_home.example.py instead)
+olight_home.py
+*.key
+*.keys
+
+# Reverse-engineering notes & artifacts (kept locally, not published)
+KEYS.md
+MESH_KEYS.md
+FINDINGS.md
+KEY_EXTRACTION_NOTES.md
+ANALYSIS.md
+MESH_CONTROL_PLAN.md
+MEETING_LIGHT.md
+extract_keys/
+extracted/
+extracted_src/
+*.apk
+*.ab
+*.bin
+*.pkl
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ── Editor / OS ──────────────────────────────────────────────────────────────
+.DS_Store
+.claude/settings.local.json
